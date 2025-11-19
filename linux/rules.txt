@@ -1,0 +1,20 @@
+Fecha Caixa
+---------------------------------------
+1-> Existe uma tabela com números de 1 a 9;
+
+2-> A cada rodada, serão lançados dois dados;
+2.1-> Caso os números 7, 8 e 9 estejam ambos marcados, será lançado apenas um dado;
+
+3-> O jogador deve escolher dois números para marcar na tabela, de forma que a sua soma seja igual a soma obtida dos dados;
+3.1-> O jogador pode usar o 0(zero) para complementar os números, se julgar necessário;
+3.2-> O jogador deve escolher apenas um número, caso houver apenas um dado, e este deverá ser igual ao dado obtido;
+
+4-> O jogador perde se:
+    - Não ter como marcar nenhum número com os dados obtidos;
+    - O jogador tentar marcar o mesmo número mais de uma vez;
+    - O jogador escolher um número já marcado;
+    - O jogador escolher números cuja soma não é igual à soma dos dados obtidos.
+
+5-> O jogador vence quando marca todos os números;
+
+6-> Após o fim do jogo a pontuação é dada pela soma dos números não marcados.
